@@ -1,16 +1,36 @@
-<?xml version="1.0"?> 
-<UGCItemInfo xmlns:xsd="http://www.w3.org/2001/XMLSchema" 
-xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"> 
-<!--mod名称--> 
-<Title>xxx</Title> 
-<!--mod修改内容说明--> 
-<Des>xxxxxxx</Des> 
-<!--mod作者-->
-<Auther>xxxx</Auther> 
-<!--语言，不要修改-->
-<Lang>schinese</Lang> 
-<!--steam 改动日志-->
-<ChangeNote>xxxxxxxxxx</ChangeNote> 
-<!--mod上传steam后自动生成的key，不要填-->
-<SteamKey_Str></SteamKey_Str> 
+<?xml version="1.0" encoding="utf-8"?>
+<UGCItemInfo xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Title>中国化市民姓名 
+- SinicizeCitizenName</Title>
+  <Des>[h2]Sinicize Citizen Name[/h2]
+Sinicize citizen names and expand them to 10,000!
+Due to the citizen name character display limit, overlong transliterations fall back to surname + single-char given name, then surname + given-name initial; Korean falls back to Hanja readings.
+[b]Supports English, Japanese, Korean, Russian and all other official languages.[/b]
+
+[h2]中国化市民姓名[/h2]
+市民姓名中国化，并将市民姓名数量扩展至10000！
+因市民姓名字符显示上限，所以音译超限时依次回退为「姓+单字名」「姓+名首字母缩写」，韩语超限注音改用汉字读音。
+[b]支持英语、日语、韩文、俄语等语言。[/b]
+
+[h3] 示例/Example: [/h3]
+中文 (Chinese)： 	 　 　 王伟
+한국어 (Korean)：　　 王伟 (왕웨이)
+日本語 (Japanese)：　 ワン・ウェイ
+Русский (Russian)：　 Ван Вэй
+Српски(Serbian)：　　Ванг Веј
+English：　　　　　　 Wang Wei
+其他 (Other)：　　　　Wang Wei
+</Des>
+  <Auther>Lulo</Auther>
+  <Lang>schinese</Lang>
+  <ChangeNote>V1.0：
+- 市民姓名中国化，并扩展至 10000（5000 男 / 5000 女）。
+- 支持英语、日语、韩文、俄语等全部官方语言。
+- 适配游戏 12 字符姓名显示上限：拉丁/俄语等音译超限时依次回退为「姓+单字名」「姓+名首字母缩写」（如 Shangguan T.），各语言独立判断；韩语保留「中文+空格+(普通话注音)」，超限注音改用汉字读音。
+
+V1.0:
+- Sinicize citizen names and expand them to 10,000 (5,000 male / 5,000 female).
+- Supports all official languages, including English, Japanese, Korean and Russian.
+- Adapted to the game's 12-character citizen name display limit: overlong transliterations fall back to surname + single-char given name, then surname + given-name initial (e.g. Shangguan T.), judged per language; Korean keeps "Chinese + space + (Mandarin transcription)" and falls back to Hanja readings when overlong.</ChangeNote>
+  <SteamKey_Str>3852575496</SteamKey_Str>
 </UGCItemInfo>
