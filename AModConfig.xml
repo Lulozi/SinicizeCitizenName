@@ -1,0 +1,16 @@
+<?xml version="1.0"?> 
+<UGCItemInfo xmlns:xsd="http://www.w3.org/2001/XMLSchema" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"> 
+<!--mod名称--> 
+<Title>xxx</Title> 
+<!--mod修改内容说明--> 
+<Des>xxxxxxx</Des> 
+<!--mod作者-->
+<Auther>xxxx</Auther> 
+<!--语言，不要修改-->
+<Lang>schinese</Lang> 
+<!--steam 改动日志-->
+<ChangeNote>xxxxxxxxxx</ChangeNote> 
+<!--mod上传steam后自动生成的key，不要填-->
+<SteamKey_Str></SteamKey_Str> 
+</UGCItemInfo>
