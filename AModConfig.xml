@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <UGCItemInfo xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <Title>中国化市民姓名
-- SinicizeCitizenName</Title>
-  <Des>[h2]Sinicize Citizen Name[/h2]
-Sinicize citizen names and expand them to 10,000!
-Due to the citizen name character display limit, overlong transliterations fall back to surname + single-char given name, then surname + given-name initial; Korean falls back to Hanja readings.
-[b]Supports English, Japanese, Korean, Russian and all other official languages.[/b]
-
-[h2]中国化市民姓名[/h2]
+ - SinicizeCitizenName</Title>
+  <Des>[h2]中国化市民姓名[/h2]
 市民姓名中国化，并将市民姓名数量扩展至10000！
 因市民姓名字符显示上限，所以音译超限时依次回退为「姓+单字名」「姓+名首字母缩写」，韩语超限注音改用汉字读音。
 [b]支持英语、日语、韩文、俄语等语言。[/b]
+
+[h2]Sinicize Citizen Name[/h2]
+Sinicize citizen names and expand them to 10,000!
+Due to the citizen name character display limit, overlong transliterations fall back to surname + single-char given name, then surname + given-name initial; Korean falls back to Hanja readings.
+[b]Supports English, Japanese, Korean, Russian and all other official languages.[/b]
 
 [h3] 示例/Example: [/h3]
 中文 (Chinese)： 	 　 　 王伟
